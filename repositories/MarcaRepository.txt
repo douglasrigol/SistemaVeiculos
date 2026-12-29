@@ -1,0 +1,36 @@
+﻿using Npgsql;
+using System;
+using System.Collections.Generic;
+using System.Text;
+using Veiculos.UI.Models;
+
+namespace Veiculos.UI.Repositories
+{
+    public class MarcaRepository
+    {
+        public void Inserir(Marca Marca)
+        {
+            using var conn = new Conexao().Conectar();
+            conn.Open();
+            using var cmd = new NpgsqlCommand("INSERT INTO Marcas (titulo) VALUES (@titulo)", conn);
+            cmd.Parameters.AddWithValue("@titulo", Marca.Codigo);
+            cmd.ExecuteNonQuery();
+        }
+
+        public List<Marca> Listar()
+        {
+            var lista = new List<Marca>();
+            using var conn = new Conexao().Conectar();
+            conn.Open();
+            using var cmd = new NpgsqlCommand("SELECT codigo, titulo FROM Marcas ORDER BY titulo", conn);
+            using var reader = cmd.ExecuteReader();
+            while (reader.Read())
+            {
+                lista.Add(new Marca { Codigo = reader.GetInt32(0), Nome = reader.GetString(1) });
+            }
+            return lista;
+        }
+    }
+
+}
+
