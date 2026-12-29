@@ -9,6 +9,16 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Update="Forms\FormMenu\FormMenu.Designer.cs">
+      <DependentUpon>FormMenu.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Veiculos.Dados\Veiculos.Dados.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Folder Include="Forms\FormMarca\" />
     <Folder Include="Forms\FormVeiculo\" />
     <Folder Include="Repositories\" />

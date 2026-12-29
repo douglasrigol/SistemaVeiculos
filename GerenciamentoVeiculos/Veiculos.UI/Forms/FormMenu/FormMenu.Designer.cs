@@ -1,6 +1,6 @@
-﻿namespace Veiculos.UI
+namespace Veiculos.UI
 {
-    partial class Form1
+    partial class FormMenu
     {
         /// <summary>
         ///  Required designer variable.
@@ -37,6 +37,7 @@
             ClientSize = new Size(2068, 1234);
             Name = "Form1";
             Text = "Form1";
+            Load += FormMenu_Load;
             ResumeLayout(false);
         }
 

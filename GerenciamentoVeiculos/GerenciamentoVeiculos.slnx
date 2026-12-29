@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Veiculos.Dados/Veiculos.Dados.csproj" Id="fdf9349a-beee-49eb-b3c2-4af27565bed4" />
   <Project Path="Veiculos.Modelos/Veiculos.Modelos.csproj" />
   <Project Path="Veiculos.UI/Veiculos.UI.csproj" />
 </Solution>

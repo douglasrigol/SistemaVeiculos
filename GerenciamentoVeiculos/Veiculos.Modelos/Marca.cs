@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Veiculos.Modelos
+﻿namespace Veiculos.Modelos
 {
     public class Marca  
     {
